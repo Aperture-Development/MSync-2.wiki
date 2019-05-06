@@ -2,12 +2,8 @@
 
 
 
-***
-
 # MariaDB
 
 
-
-***
 
 # Hosting Providers

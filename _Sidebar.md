@@ -4,9 +4,13 @@
 * [Database](https://github.com/Aperture-Development/MSync-2/wiki/Database)  
 * [MySQLoo](https://github.com/Aperture-Development/MSync-2/wiki/MySQLoo)  
   
+***
+
 ### Setup
 * [Installation](https://github.com/Aperture-Development/MSync-2/wiki/Installation)  
 * [Setup and Config](https://github.com/Aperture-Development/MSync-2/wiki/Setup-and-Configuration)  
+
+***
 
 ### Modules
 * [MRSync](https://github.com/Aperture-Development/MSync-2/wiki/MRSync)  

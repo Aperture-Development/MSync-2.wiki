@@ -1,1 +1,13 @@
-MySQL or MariaDB or Hosted
+# MySQL
+
+
+
+***
+
+# MariaDB
+
+
+
+***
+
+# Hosting Providers

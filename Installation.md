@@ -29,3 +29,5 @@ This way does not require any additional software or setup steps, but it also do
 1. Download the latest MSync-2 release from here: https://github.com/Aperture-Development/MSync-2/releases
 
 2. Open the zip file and Drag & Drop the MSync-2-master folder into ``garrysmod/addons``
+
+3. Done! The addon is now installed and will be avaiable at the next server start

@@ -23,3 +23,9 @@ Another way of setting up MSync is using GitClone, that way you can update MSync
 To update MSync 2, stop your server and navigate to the ``garrysmod/addons/MSync-2-master`` folder. Now open a terminal here and type ``git pull origin master``
 
 # Manually
+
+This way does not require any additional software or setup steps, but it also does not support automatic or easy updating.
+
+1. Download the latest MSync-2 release from here: https://github.com/Aperture-Development/MSync-2/releases
+
+2. Open the zip file and Drag & Drop the MSync-2-master folder into ``garrysmod/addons``

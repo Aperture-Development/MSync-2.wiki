@@ -1,1 +1,5 @@
-Workshop or File addon
+### Workshop ( recommended )
+
+### GitClone
+
+### Manual

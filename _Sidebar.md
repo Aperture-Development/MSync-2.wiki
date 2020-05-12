@@ -15,3 +15,8 @@
 ### Modules
 * [MRSync](https://github.com/Aperture-Development/MSync-2/wiki/MRSync)  
 * [MBSync](https://github.com/Aperture-Development/MSync-2/wiki/MBSync)  
+
+***
+
+### Other
+* [FAQ](https://github.com/Aperture-Development/MSync-2/wiki/FAQ)

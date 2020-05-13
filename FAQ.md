@@ -1,1 +1,1 @@
-Frequently asked Questions
+# Q: What are server groups and why are they important?

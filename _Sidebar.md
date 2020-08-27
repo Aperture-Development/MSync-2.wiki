@@ -19,5 +19,15 @@
 
 ***
 
+### API
+* Database
+* Modules
+* Logging
+* ULX
+* NetBit ( WIP )
+* MGUI ( WIP )
+
+***
+
 ### Other
 * [FAQ](https://github.com/Aperture-Development/MSync-2/wiki/FAQ)

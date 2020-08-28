@@ -13,9 +13,9 @@
 ***
 
 ### Modules & Features
-* [Server Groups](https://github.com/Aperture-Development/MSync-2/wiki/Server-Groups)  
-* [MRSync](https://github.com/Aperture-Development/MSync-2/wiki/MRSync)  
-* [MBSync](https://github.com/Aperture-Development/MSync-2/wiki/MBSync)  
+* [Server Groups](https://github.com/Aperture-Development/MSync-2/wiki/Modules-&-Features#server-groups)  
+* [MRSync](https://github.com/Aperture-Development/MSync-2/wiki/Modules-&-Features#mrsync)  
+* [MBSync](https://github.com/Aperture-Development/MSync-2/wiki/Modules-&-Features#mbsync)  
 
 ***
 

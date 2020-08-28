@@ -1,1 +1,1 @@
-Server Groups explainations
+Server groups allow you to group your servers in sub teams. Modules will just sync things that are explicity told to sync it across all servers, otherwise it will just sync it with servers that have the same server group.

@@ -20,12 +20,12 @@
 ***
 
 ### API
-* Database
-* Modules
-* Logging
-* ULX
-* NetBit ( WIP )
-* MGUI ( WIP )
+* [Database](https://github.com/Aperture-Development/MSync-2/wiki/API#database)
+* [Modules](https://github.com/Aperture-Development/MSync-2/wiki/API#modules)
+* [Logging](https://github.com/Aperture-Development/MSync-2/wiki/API#logging)
+* [ULX](https://github.com/Aperture-Development/MSync-2/wiki/API#ulx)
+* [NetBit ( WIP )](https://github.com/Aperture-Development/MSync-2/wiki/API#netbit)
+* [MGUI ( WIP )](https://github.com/Aperture-Development/MSync-2/wiki/API#mgui)
 
 ***
 
